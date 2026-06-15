@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  color: #e4e4e7;
+  background-color: #09090b;
+  font-family: Inter, "Segoe UI", sans-serif;
+}
+
+html, body, #root { min-height: 100%; }
+body { margin: 0; background:
+  radial-gradient(circle at top, rgba(99,102,241,0.15), transparent 20%),
+  linear-gradient(145deg, #09090b 0%, #111827 45%, #09090b 100%);
+}
+
+* { box-sizing: border-box; }
+button, input, select { font: inherit; }
